@@ -61,7 +61,7 @@ int main() {
 
         opengl::Model backpack("../src/models/backpack/backpack.obj");
 
-        opengl::Model cube("../src/models/cube/cube.obj");
+        opengl::Model cube("../src/models/cube/cube.stl");
         opengl::shader baseShader("../shaders/base_material/vert.shader","../shaders/base_material/frag.shader");
         opengl::shader lightSourceShader("../shaders/light_source/vert.shader","../shaders/light_source/frag.shader");
         opengl::shader directionlLightShader("../shaders/directional_light/vert.shader", "../shaders/directional_light/frag.shader");
